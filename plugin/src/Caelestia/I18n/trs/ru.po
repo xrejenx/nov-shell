@@ -10861,8 +10861,8 @@ msgid ""
 msgstr "Загрузка и сборка Wormhole от AstraSuite с помощью CMake. Это может занять несколько минут; исходники сохраняются в кэше на следующий раз."
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
-msgid "Stopping Wormhole and putting the previous portal settings back."
-msgstr "Остановка Wormhole и возврат прежних настроек порталов."
+msgid "Stopping Wormhole and going back to the stock GTK portal."
+msgstr "Остановка Wormhole и возврат к стандартному порталу GTK."
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid "Restarting xdg-desktop-portal so the change takes effect."
@@ -10877,10 +10877,10 @@ msgstr "Wormhole не установлен. Установка собирает 
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid ""
-"The Wormhole files are installed, but xdg-desktop-portal still uses its "
-"other backend. Switch it on below so file pickers, app choosers, screen "
+"The Wormhole files are installed, but xdg-desktop-portal still uses the "
+"stock GTK backend. Switch it on below so file pickers, app choosers, screen "
 "sharing and permission dialogs open Wormhole."
-msgstr "Файлы Wormhole установлены, но xdg-desktop-portal всё ещё использует другой бэкенд. Включите его ниже, чтобы диалоги выбора файлов, приложений, демонстрации экрана и разрешений открывались через Wormhole."
+msgstr "Файлы Wormhole установлены, но xdg-desktop-portal всё ещё использует стандартный бэкенд GTK. Включите его ниже, чтобы диалоги выбора файлов, приложений, демонстрации экрана и разрешений открывались через Wormhole."
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid ""
@@ -10903,8 +10903,8 @@ msgid "Wormhole"
 msgstr "Wormhole"
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
-msgid "Not selected"
-msgstr "Не выбрано"
+msgid "GTK"
+msgstr "GTK"
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid "Portal service"
@@ -10936,9 +10936,9 @@ msgstr "Использовать Wormhole для порталов рабочег
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid ""
-"Write ~/.config/xdg-desktop-portal/portals.conf and restart the portal "
-"service; the previous file is kept as a backup"
-msgstr "Записывает ~/.config/xdg-desktop-portal/portals.conf и перезапускает службу порталов; прежний файл сохраняется как резервная копия"
+"On, the portal dialogs open Wormhole; off, they go back to the stock GTK "
+"portal (portals.conf is backed up)"
+msgstr "Включено — диалоги порталов открываются в Wormhole; выключено — они возвращаются к стандартному порталу GTK (portals.conf сохраняется в резервную копию)"
 
 #: modules/nexus/pages/plugins/WormholeSettings.qml
 msgid "Restart portals"
@@ -14162,8 +14162,8 @@ msgid "Wormhole removed"
 msgstr "Wormhole удалён"
 
 #: services/Wormhole.qml
-msgid "Desktop portals go back to what they used before"
-msgstr "Порталы рабочего стола возвращаются к прежнему варианту"
+msgid "Desktop portals go back to the GTK portal"
+msgstr "Порталы рабочего стола возвращаются к порталу GTK"
 
 #: services/Wormhole.qml
 msgid "Wormhole selected"
