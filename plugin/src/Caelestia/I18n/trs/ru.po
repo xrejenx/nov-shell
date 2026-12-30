@@ -10944,6 +10944,10 @@ msgstr "Включено — диалоги порталов открывают�
 msgid "Restart portals"
 msgstr "Перезапустить порталы"
 
+#: modules/nexus/pages/plugins/WormholeSettings.qml
+msgid "Restart xdg-desktop-portal, for an app still showing the GTK dialogs"
+msgstr "Перезапуск xdg-desktop-portal, если приложение всё ещё показывает диалоги GTK"
+
 #: modules/nexus/pages/PluginsPage.qml
 msgid "FESTIVE PACK"
 msgstr "ПРАЗДНИЧНЫЙ НАБОР"
